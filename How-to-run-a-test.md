@@ -43,3 +43,7 @@ Bellow is my code inside Test10.js:
 
 
 In the above code, Student.OWL is an RDF file that I created in protege and includes a student information in RDF Format. I have saved this file on my hard drive. Executing this code shows the student information in RDF in Mac Terminal. If you want to run this code, you need to create this Student.OWL file and save it on your hard drive.
+
+if you find  this page helpful, please cite my articles at: 
+
+http://ascelibrary.org/action/doSearch?ContribStored=Niknam%2C+M
